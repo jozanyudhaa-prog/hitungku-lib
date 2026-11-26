@@ -1,0 +1,6 @@
+*.o
+*.a
+*.exe
+example
+test_runner
+.vscode/
